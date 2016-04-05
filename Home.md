@@ -1,3 +1,3 @@
 # Ohjelmistosuunnittelu harjoitustyö
+Tekijät: Sanna Räisänen ja Ellinoora Aurasmaa
 ## Nettitestisivusto
-## Sanna Räisänen ja Ellinoora Aurasmaa
