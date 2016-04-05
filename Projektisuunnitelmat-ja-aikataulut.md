@@ -1,5 +1,7 @@
 # Projektisuunnitelma
 
+|Kuka|Mitä|
+|---|---|
 |Sanna hoitaa:|PHP-koodin pääosin|
 |  | Profiilin |
 |  | Evästemainokset |
