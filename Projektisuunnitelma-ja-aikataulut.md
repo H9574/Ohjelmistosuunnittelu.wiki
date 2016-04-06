@@ -34,6 +34,12 @@ Ellin päärooli on HTML vastaava. Ellin työhön kuuluu mm. sivuston ulkonäkö
 | 5 | Luonnon katastrofi | Jäädään eloon | Kaikki |
 | 3 | Piristeet loppuu | Se kumpi oli myöhässä/unohti hakee | Riippuu tilanteesta |
 
+#Huomioitavat riskit ohjelmassa
+
+|Todennäköisyys|Riski| Miten hoidetaan | Kuka hoitaa |
+|---|---|---|---|
+| 1 | Joku paskoo tietokannan ulkoa käsin | Laitetaan ehdot, millaista tietoa riveille saa ainoastaan syöttää | Sanna |
+
 #Aikataulut
 ##Sanna
 |Päivä|Tunnit|Mitä teki|
