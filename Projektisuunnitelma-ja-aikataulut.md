@@ -20,6 +20,19 @@ Ellin päärooli on HTML vastaava. Ellin työhön kuuluu mm. sivuston ulkonäkö
 |  | Rakennesuunnittelun |
 |  | Sihteerintyöt |
 
+##Riskit
+1=todennäköinen
+3=mahdollista, mutta ei niin todennäköistä
+5=tuskin tapahtuu
+|Todennäköisyys|Riski| Miten hoidetaan | Kuka hoitaa |
+|---|---|---|---|
+| 5 | Joku kuolee ryhmästä | Viedään kukkia haudalle ja heittää lapaset nurkkaan | Eloon jäänyt |
+| 4 | Sanna häviää | Sanna metsästetään keihäin ja kirvein | Elli |
+| 3 | Elli häviää | Elli metsästetään haulikolla ja kissalla | Sanna |
+| 2 | tiedostot/koodit katoaa tai rikkoutuu | Palautetaan tai tehdään uudelleen/korjataan | Elli, Sanna (Rantala Ari) |
+| 5 | Luonnon katastrofi | Jäädään eloon | Kaikki |
+| 3 | Piristeet loppuu | Se kumpi oli myöhässä/unohti hakee | Riippuu tilanteesta |
+
 #Aikataulut
 ##Sanna
 |Päivä|Tunnit|Mitä teki|
