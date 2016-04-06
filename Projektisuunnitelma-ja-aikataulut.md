@@ -24,6 +24,7 @@ Ellin päärooli on HTML vastaava. Ellin työhön kuuluu mm. sivuston ulkonäkö
 1=todennäköinen
 3=mahdollista, mutta ei niin todennäköistä
 5=tuskin tapahtuu
+
 |Todennäköisyys|Riski| Miten hoidetaan | Kuka hoitaa |
 |---|---|---|---|
 | 5 | Joku kuolee ryhmästä | Viedään kukkia haudalle ja heittää lapaset nurkkaan | Eloon jäänyt |
