@@ -3,7 +3,11 @@
 Ryhmämme tekee huumorimielisen testisivun yli 18 vuotiaille. Testit eivät ole tehty totisesti ja ovat lähinnä tarkoitettu hauskaksi ja rennoksi ajanvietoksi.
 
 ##Työnjako
+###Sanna
+Sannan päärooli on PHP vastaava. Hän toteuttaa PHP:n vaikeimmat kohdat ja opettaa samalla Elliä.
 
+###Elli
+Ellin päärooli on HTML vastaava. Ellin työhön kuuluu mm. sivuston ulkonäkö, css ja kysymysten laatiminen ja niiden teko PHP:llä.
 
 ##Vastuut
 |Kuka|Mitä|
