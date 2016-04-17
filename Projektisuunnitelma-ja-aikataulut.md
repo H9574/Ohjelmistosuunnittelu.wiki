@@ -1,6 +1,6 @@
 # Projektisuunnitelma
 ##Projektin kuvaus
-Ryhmämme tekee huumorimielisen testisivun yli 18 vuotiaille erilaisille ihmisille. Testit eivät ole tehty totisesti ja ovat lähinnä tarkoitettu hauskaksi ja rennoksi ajanvietoksi. Sivustolle tulee profiili jokaiselle käyttäjälle. Profiilin ominaisuudet luetellaan myöhemmin. Sivulle on mahdollista ostaa mainospaikkoja, jotka liittyvät kyselyihin edes etäisellä tavalla. Sivustomme tulee kysymään onko käyttäjä 18 vuotias. Kuitenkin mahdollinen rajaus päätetään myöhemmin kyselyiden edetessä.
+Ryhmämme tekee huumorimielisen testisivun yli 18 vuotiaille erilaisille ihmisille. Testit eivät ole tehty totisesti ja ovat lähinnä tarkoitettu hauskaksi ja rennoksi ajanvietoksi. Sivustolle tulee profiili jokaiselle käyttäjälle. Profiilin ominaisuudet luetellaan myöhemmin. Sivulle on mahdollista ostaa mainospaikkoja, jotka liittyvät vastattuihin kyselyihin etäisellä tavalla. Muussa tapauksessa mainokset ovat sattuman varaisia.
 
 Opintojaksolla pitää tehdä verkkosivu. Valitsimme kyselysivun sen mielenkiintoisuuden ja mahdollisuuksien vuoksi. Opintojaksoissa yhdistyy ohjelmistosuunnittelu, HTML ja PHP.
 
