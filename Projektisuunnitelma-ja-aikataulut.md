@@ -35,16 +35,14 @@ V7=ei merkitystä
 | 5 | Joku kuolee ryhmästä | V1 | Viedään kukkia haudalle ja heittää lapaset nurkkaan | Eloon jäänyt |
 | 5 | Sanna häviää | V1 | Sanna metsästetään keihäin ja kirvein | Elli |
 | 3 | Elli häviää | V3 | Elli metsästetään haulikolla ja kissalla | Sanna |
-| 2 | tiedostot/koodit katoaa tai rikkoutuu | V2 | Palautetaan tai tehdään uudelleen/korjataan. 
-Ennalta ehkäistään tallentamalla monta versiota. | Elli, Sanna (Rantala Ari) |
+| 2 | tiedostot/koodit katoaa tai rikkoutuu | V2 | Palautetaan tai tehdään uudelleen/korjataan. Ennalta ehkäistään tallentamalla monta versiota. | Elli, Sanna (Rantala Ari) |
 | 5 | Luonnon katastrofi | V3 | Jäädään eloon | Kaikki |
 | 3 | Piristeet loppuu | V2 | Se kumpi oli myöhässä/unohti hakee | Riippuu tilanteesta |
 | 4 | Sanna sairastuu | V1 | Sanna parantelee itseään ja Elli koettaa selvitä | Sanna |
 | 2 | Elli sairastuu | V3 | Elli koettaa parantua ja Sanna jatkaa entiseen malliin | Elli |
 | 4 | Kotikone hajoaa | V3 | Siirtyy koulun koneelle | Koneen omistaja |
 | 3 | Aika loppuu kesken | V3 | Anellaan armoa | Sanna ja Elli |
-| 5 | Vaatimukset muuttuvat kesken projektin | V1 | Muutokset toteutetaan siltä osin imtä pystytään 
-tai vaihtoehtoisesti neuvotellaan | Molemmat |
+| 5 | Vaatimukset muuttuvat kesken projektin | V1 | Muutokset toteutetaan siltä osin imtä pystytään tai vaihtoehtoisesti neuvotellaan | Molemmat |
 
 
 
