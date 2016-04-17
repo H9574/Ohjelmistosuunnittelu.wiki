@@ -1,3 +1,3 @@
 # Sivustojen piirretyt hahmotelmat
 Ensimmäinen kuva, joka piirrettiin ajatuksesta NinjaMock:lla:
-![NinjaMock](NinjaMockOhjelmistosuunnittelu.png)#EkaSuunnitelma
+![NinjaMock](NinjaMockOhjelmistosuunnitelma.PNG)#EkaSuunnitelma
