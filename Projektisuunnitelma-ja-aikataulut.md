@@ -8,6 +8,7 @@ Ryhmämme tekee huumorimielisen testisivun yli 18 vuotiaille erilaisille ihmisil
 Opintojaksolla pitää tehdä verkkosivu. Valitsimme kyselysivun sen mielenkiintoisuuden ja mahdollisuuksien vuoksi. Opintojaksoissa yhdistyy ohjelmistosuunnittelu, HTML ja PHP.
 
 ##Luvat
+![Osapuolet](https://github.com/H9574/Ohjelmistosuunnittelu/blob/master/OsapuoletOhjelmistosuunnittelu.PNG)
 Nämä documentaatiot omistaa JAMK, Sanna Räisänen ja Ellinoora Aurasmaa
 
 ###Asiakas
