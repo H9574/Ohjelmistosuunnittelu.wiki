@@ -1,6 +1,6 @@
 # Ohjelmistosuunnittelu harjoitustyö
 Tekijät: Sanna Räisänen ja Ellinoora Aurasmaa
-##Ongelma
+##Ongelma ja sen ratkaisu
 Maailmassa on tuhansia suomalaisia, jotka kokevat tylsistymistä aika ajoin eivätkä keksi tekemistä vaikka istuvat maailman mahtavimman tietoverkon, internetin, äärellä. Päätimme luoda näille tylsistyneille täysi-ikäisille ihmisille loistavan vaihtoehdon tylsistyneenä näytön tuijotukselle ja iän ikuisille kissavideoille.
 
 
