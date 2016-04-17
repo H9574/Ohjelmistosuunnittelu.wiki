@@ -1,0 +1,1 @@
+#Käsitemalli ja luokkakaavio
