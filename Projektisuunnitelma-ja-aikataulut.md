@@ -1,6 +1,22 @@
 # Projektisuunnitelma
 ##Projektin kuvaus
-Ryhmämme tekee huumorimielisen testisivun yli 18 vuotiaille. Testit eivät ole tehty totisesti ja ovat lähinnä tarkoitettu hauskaksi ja rennoksi ajanvietoksi.
+Ryhmämme tekee huumorimielisen testisivun yli 18 vuotiaille erilaisille ihmisille. Testit eivät ole tehty totisesti ja ovat lähinnä tarkoitettu hauskaksi ja rennoksi ajanvietoksi. Sivustolle tulee profiili jokaiselle käyttäjälle. Profiilin ominaisuudet luetellaan myöhemmin. Sivulle on mahdollista ostaa mainospaikkoja, jotka liittyvät kyselyihin edes etäisellä tavalla. Sivustomme tulee kysymään onko käyttäjä 18 vuotias. Kuitenkin mahdollinen rajaus päätetään myöhemmin kyselyiden edetessä.
+
+Opintojaksolla pitää tehdä verkkosivu. Valitsimme kyselysivun sen mielenkiintoisuuden ja mahdollisuuksien vuoksi. Opintojaksoissa yhdistyy ohjelmistosuunnittelu, HTML ja PHP.
+
+##Luokittelu
+Julkinen
+
+##Luvat
+Nämä documentaatiot omistaa JAMK, Sanna Räisänen ja Ellinoora Aurasmaa
+
+###Asiakas
+Asiakas on meidän tapauksessa kuvitteellinen.
+Tiina Dolphin Virus 040383048022
+
+###Ohjaajat
+Juha Peltomäki
+Ari Rantala
 
 ##Työnjako
 ###Sanna
