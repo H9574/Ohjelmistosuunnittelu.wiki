@@ -1,6 +1,7 @@
 #Use Case Diagram
 ![UseCaseDiagram](http://student.labranet.jamk.fi/~H9571/PHP/UseCase.PNG)
 [Kuva isompana](http://student.labranet.jamk.fi/~H9571/PHP/UseCase.PNG)
+
 #Scrum User Stories
 
 ###Asiakas1
