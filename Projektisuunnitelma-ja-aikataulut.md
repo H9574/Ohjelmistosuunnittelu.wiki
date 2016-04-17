@@ -31,7 +31,7 @@ V5=harmillista
 V7=ei merkitystä
 
 |Todennäköisyys|Riski| Vakavuus | Miten hoidetaan | Kuka hoitaa |
-|---|---|---|---|
+|---|---|---|---|---|
 | 5 | Joku kuolee ryhmästä | V1 | Viedään kukkia haudalle ja heittää lapaset nurkkaan | Eloon jäänyt |
 | 5 | Sanna häviää | V1 | Sanna metsästetään keihäin ja kirvein | Elli |
 | 3 | Elli häviää | V3 | Elli metsästetään haulikolla ja kissalla | Sanna |
