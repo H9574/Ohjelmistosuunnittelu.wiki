@@ -15,8 +15,7 @@ Asiakas on meidän tapauksessa kuvitteellinen.
 Tiina Dolphin Virus 040383048022
 
 ###Ohjaajat
-Juha Peltomäki
-Ari Rantala
+Juha Peltomäki ja Ari Rantala
 
 ##Työnjako
 ###Sanna
