@@ -75,14 +75,26 @@ V7=ei merkitystä
 |xxx|1h|aiheen valinta ja ensimmäinen mockup-versio katsaus|
 |xxx|2h|Dokumentaation aloitusta, keksitty asiakas ja user storeja|
 |xxx|4h|sivujen perusteiden ohjelmointia kuten navbar ja yksinkertainen sisään kirjautuminen|
-|5.4.16|3h|Sekvenssikaavio ja User case, Ellille pika kurssi miten tehdä php:llä mallipohjia|
+|xxx|2h|php perusteita, Ellille pikakurssi miten tehdä php:llä testejä|
+|28.4.16|1h|Esitutkimusta|
+|5.4.16|3h|Sekvenssikaavio ja User case|
 |14.4.16|3h|tietokannan ohjelmoiminen mysql:n ja yritys yhdistää sivuihin (ei toimiva todellakaan)|
 |17.4.16|5h|er-mallin tekeminen, tasomalli, dokumentteja|
 |18.4.16|7h|tietokanna korjaus, sisään kirjautuminen tietokannassa olevilla tiedoilla, Ellin koodin tarkistusta|
 |19.4.16|5h|tilin luominen, sessiomainosten luominen, yritys luoda profiilissa olevasta tiedosta mainos|
 |20.4.16|6h|dokumentaatiota, profiilista mainoksen saamista toimimaan|
+||yht: 39h||
 ##Elli
 |Päivä|Tunnit|Mitä teki|
 |---|---|---|
 |xxx|2h|aiheen valinta ja ensimmäinen mockup-versio|
-|5.4.16|2h|Sekvenssikaavio ja User case|
+|xxx|2h|Kysely aiheiden keksiminen, keksitty asiakas, user story|
+|xxx|5h|html ja css tekeminen|
+|xxx|2h|Eläinkysely|
+|28.4.16|3h|Sannan avustaminen (oksennussangon pitely)|
+|4.4.16|3h|kaavioita|
+|9.4.16|1h|psykopaattikysely, henkinenikäkysely|
+|12.4.16|1h|koskakuoletkysely, älykkyyskysely|
+|19.4.16|1,5h|reqular expression -lauseen tekeminen ja tarkistus|
+|20.4.16|2h|siistit dokumentteja|
+||yht: 25h||
