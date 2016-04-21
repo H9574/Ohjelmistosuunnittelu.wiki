@@ -2,6 +2,9 @@
 ###Ensimmäinen kuva, joka piirrettiin ajatuksesta NinjaMock:lla:
 ![NinjaMock](https://github.com/H9574/Ohjelmistosuunnittelu/blob/master/NinjaMockOhjelmistosuunnittelu.PNG)
 
+###etusivu
+![etusivu](https://github.com/H9574/Ohjelmistosuunnittelu/blob/master/etusivu.png)
+
 #Kysymykset
 ## Yksi testeistä
 
