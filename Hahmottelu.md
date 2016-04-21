@@ -5,6 +5,15 @@
 ###etusivu
 ![etusivu](https://github.com/H9574/Ohjelmistosuunnittelu/blob/master/etusivu.png)
 
+###kyselysivu
+![kyselyhahmotelma](https://github.com/H9574/Ohjelmistosuunnittelu/blob/master/kyselysivu.png)
+
+###profiilinluonti
+![profile](https://github.com/H9574/Ohjelmistosuunnittelu/blob/master/profiili.png)
+
+###pelisivut by elli
+![EllinSivut](https://github.com/H9574/Ohjelmistosuunnittelu/blob/master/pelisivuEllinJarkynHyvaSivu.png)
+
 #Kysymykset
 ## Yksi testeistä
 
