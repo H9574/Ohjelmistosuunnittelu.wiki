@@ -1,5 +1,8 @@
 # Ohjelmistosuunnittelun ja www-palvelinohjelmoinnin harjoitustyö
 Tekijät: Sanna Räisänen ja Ellinoora Aurasmaa
+
+# [TÄSTÄ LOPULLISEEN LUOMUKSEEN!!!](http://student.labranet.jamk.fi/~H9574/PHP/KyselyHarjoitus/)
+
 ##Ongelma ja sen ratkaisu
 Maailmassa on tuhansia suomalaisia, jotka kokevat tylsistymistä aika ajoin eivätkä keksi tekemistä vaikka istuvat maailman mahtavimman tietoverkon, internetin, äärellä. Päätimme luoda näille tylsistyneille täysi-ikäisille ihmisille loistavan vaihtoehdon tylsistyneenä näytön tuijotukselle ja iän ikuisille kissavideoille.
 
