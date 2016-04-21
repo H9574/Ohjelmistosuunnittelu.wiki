@@ -96,5 +96,5 @@ V7=ei merkitystä
 |9.4.16|1h|psykopaattikysely, henkinenikäkysely|
 |12.4.16|1h|koskakuoletkysely, älykkyyskysely|
 |19.4.16|1,5h|reqular expression -lauseen tekeminen ja tarkistus|
-|20.4.16|2h|siistit dokumentteja|
+|20.4.16|2h|dokumenttejen siistimistä|
 ||yht: 25h||
