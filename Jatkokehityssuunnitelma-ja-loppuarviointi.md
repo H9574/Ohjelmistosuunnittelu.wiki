@@ -1,5 +1,5 @@
 ##Loppu arviointi
-Sisältö jäi vähän laihan puoleiseksi sivuilla. Toinen mikä jäi vähän puolitiehen oli evästemainokset, jotka oli tarkoitus saada tietokannan profiilissa olevista tiedoista. Muuta huomautettavaa on aika brutaali kirjautumisikkuna joka valloittaa koko ruudun. Käytimme sivuilla kurssilla opetettuja asioita kuten mysql tietokantaa, sessiomainontaa sekä salasana hash suojausta.
+Sisältö jäi vähän laihan puoleiseksi sivuilla. Toinen mikä jäi vähän puolitiehen oli evästemainokset, jotka oli tarkoitus saada tietokanta profiilissa olevista tiedoista kirjautumisen yhteydessä. Muuta huomautettavaa on aika brutaali kirjautumisikkuna joka valloittaa koko ruudun. Käytimme sivuilla kurssilla opetettuja asioita kuten mysql tietokantaa, sessiomainontaa sekä salasana hash suojausta.
 
 Kurssiarvosana arvio www-palvelinohjelmoinnista: 3
 
